@@ -1,0 +1,17 @@
+name: repository_dispatch debug
+
+on:
+  repository_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print entire github.event
+        run: |
+          echo "=== GITHUB EVENT ==="
+          echo "${{ toJson(github.event) }}"
+          echo "=== END EVENT ==="
