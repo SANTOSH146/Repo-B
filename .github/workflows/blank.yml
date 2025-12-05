@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print payload
-        run: echo "Received event for environment: ${{ github.event.client_payload.env }}"
+        run: echo "Received event for environment:${{ github.event.client_payload.env }}"
